@@ -1,0 +1,9 @@
+car_price_model_final.pkl
+
+car_price_model_final.pkl
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
